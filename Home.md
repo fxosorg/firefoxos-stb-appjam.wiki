@@ -1,6 +1,14 @@
 [ケーブルテレビアプリハッカソン(アプリジャム)](http://apply.triaws.com/) に向けてコミュニティメンバーで情報共有するためのリポジトリ＆ [Wiki](https://github.com/fxos-jp/firefoxos-stb-appjam/wiki) です。
 
-STB 用の Firefox OS シミュレータや TV Manager API に関する知見やサンプルコードの共有に使ってください。
+Firefox OS の STB 向けシミュレータや TV Manager API に関する知見やサンプルコードの共有に使ってください。
 
 サンプルコードは [リポジトリの方](https://github.com/fxos-jp/firefoxos-stb-appjam) にファイルを追加するなり、自分のリポジトリを作ってリンクするなりご自由に。
 ドキュメントやメモ、Tips などの共有についてはこの Wiki に共有頂けると嬉しいです。
+
+* TV Manager API: http://seanyhlin.github.io/TV-Manager-API/
+![TV Manager API の UML ダイアグラム](http://seanyhlin.github.io/TV-Manager-API/assets/images/tv-manager-api.png)
+
+* TV Manager API 対応 Simulator by Panasonic STB:
+  * http://apply.triaws.com/data/win32/fxos-simulator-3.0-win32.xpi
+  * http://apply.triaws.com/data/mac64/fxos-simulator-3.0-mac64.xpi
+  * http://apply.triaws.com/data/linux-x86_64/fxos-simulator-3.0-linux-x86_64.xpi

@@ -18,6 +18,7 @@ Firefox OS の STB 向けシミュレータや TV Manager API に関する知見
   * [Firefox OS for TV UX Overview](https://blog.mozilla.org/ux/2015/04/firefox-os-for-tv-ux-overview/)
 * TV のアプリ開発について
   * [MDN- TVs and connected devices](https://developer.mozilla.org/en-US/Firefox_OS/TVs_connected_devices)
-  * [Building Blocks for TV](https://developer.mozilla.org/en-US/Apps/Design/Firefox_OS_TV_UX/Building_blocks)
+  * [TV app layout guide](https://developer.mozilla.org/en-US/Apps/Design/Firefox_OS_TV_UX/App_layout_guide)
+  * [TV Building Blocks](https://developer.mozilla.org/en-US/Apps/Design/Firefox_OS_TV_UX/Building_blocks)
 
 STB の実機で動作を確認されたい方のためには [Mozilla Japan オフィス](http://www.mozilla.jp/about/contact/#office) に STB を展示しています。[Factory Space を解放している日](http://ja.mozillafactory.org/calendar) にお越し頂くか、Mozilla Japan のスタッフにご連絡頂き、おさわりタイムの予約をしてください。

@@ -13,4 +13,11 @@ Firefox OS の STB 向けシミュレータや TV Manager API に関する知見
   * http://apply.triaws.com/data/mac64/fxos-simulator-3.0-mac64.xpi
   * http://apply.triaws.com/data/linux-x86_64/fxos-simulator-3.0-linux-x86_64.xpi
 
+* TV の UX について
+  * [Firefox OS TV User Interface & Animation Design](https://blog.mozilla.org/ux/2015/04/firefox-os-tv-user-interface-animation-design/)
+  * [Firefox OS for TV UX Overview](https://blog.mozilla.org/ux/2015/04/firefox-os-for-tv-ux-overview/)
+* TV のアプリ開発について
+  * [MDN- TVs and connected devices](https://developer.mozilla.org/en-US/Firefox_OS/TVs_connected_devices)
+  * [Building Blocks for TV](https://developer.mozilla.org/en-US/Apps/Design/Firefox_OS_TV_UX/Building_blocks)
+
 STB の実機で動作を確認されたい方のためには [Mozilla Japan オフィス](http://www.mozilla.jp/about/contact/#office) に STB を展示しています。[Factory Space を解放している日](http://ja.mozillafactory.org/calendar) にお越し頂くか、Mozilla Japan のスタッフにご連絡頂き、おさわりタイムの予約をしてください。

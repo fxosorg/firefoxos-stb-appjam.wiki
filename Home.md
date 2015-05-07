@@ -9,11 +9,6 @@ Firefox OS の STB 向けシミュレータや TV Manager API に関する知見
 ![TV Manager API の UML ダイアグラム](http://seanyhlin.github.io/TV-Manager-API/assets/images/tv-manager-api.png)
 
 * TV Manager API 対応 Simulator by Panasonic STB:
-  * http://apply.triaws.com/data/win32/fxos-simulator-3.0-win32.xpi
-  * http://apply.triaws.com/data/mac64/fxos-simulator-3.0-mac64.xpi
-  * http://apply.triaws.com/data/linux-x86_64/fxos-simulator-3.0-linux-x86_64.xpi
-
-* 5/7 ハンズオン用 Simulator by Panasonic STB:
   * [Win 版](http://f.dynamis.jp/mozilla/simulator/fxos-simulator-3.0-win32.xpi)
   * [Mac 版](http://f.dynamis.jp/mozilla/simulator/fxos-simulator-3.0-mac64.xpi)
   * [Linux 版(64bit)](http://f.dynamis.jp/mozilla/simulator/fxos-simulator-3.0-linux-x86_64.xpi)

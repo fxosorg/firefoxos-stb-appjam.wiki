@@ -14,9 +14,9 @@ Firefox OS の STB 向けシミュレータや TV Manager API に関する知見
   * http://apply.triaws.com/data/linux-x86_64/fxos-simulator-3.0-linux-x86_64.xpi
 
 * 5/7 ハンズオン用 Simulator by Panasonic STB:
-  * https://github.com/fxosorg/firefoxos-stb-appjam/simulator/fxos-simulator-3.0-win32.xpi
-  * https://github.com/fxosorg/firefoxos-stb-appjam/simulator/fxos-simulator-3.0-mac64.xpi
-  * https://github.com/fxosorg/firefoxos-stb-appjam/simulator/fxos-simulator-3.0-linux-x86_64.xpi
+  * [Win 版](https://github.com/fxosorg/firefoxos-stb-appjam/simulator/fxos-simulator-3.0-win32.xpi)
+  * [Mac 版](https://github.com/fxosorg/firefoxos-stb-appjam/simulator/fxos-simulator-3.0-mac64.xpi)
+  * [Linux 版(64bit)](https://github.com/fxosorg/firefoxos-stb-appjam/simulator/fxos-simulator-3.0-linux-x86_64.xpi)
 
 * TV の UX について
   * [Firefox OS TV User Interface & Animation Design](https://blog.mozilla.org/ux/2015/04/firefox-os-tv-user-interface-animation-design/)

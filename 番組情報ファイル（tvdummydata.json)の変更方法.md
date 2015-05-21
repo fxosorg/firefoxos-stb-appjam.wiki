@@ -56,3 +56,8 @@ Firefox OS Simulator 3.0 for STB では、 番組情報ファイル(tvdummydata.
  * 再生できる動画フォーマットはシミュレータを動作させるプラットフォームに依存します。詳細は　[Firefox OS Simulator Audio/Video コーデックの制限](https://developer.mozilla.org/ja/docs/Tools/Firefox_OS_Simulator#Audio.2Fvideo_codecs) を参照してください。
  * TVTuner に対し、登録できる TVSource は1つだけの様です。
  * 動画ファイルは必ず「dummy」フォルダに入っている必要があります。(入っていないと TV Manager API が使えません!)
+
+* 実際の番組表データを埋め込んだ番組情報ファイル
+ * [tvdummydata.json](https://raw.githubusercontent.com/fxosorg/firefoxos-stb-appjam/master/tvdummydata/201505202220/tvdummydata.json)
+ * 実機で番組表データを取得し、番組情報ファイルに埋め込みました。(取得日時: 2015/5/20 22:20)
+ * 番組名や説明等、主要な情報は取得しましたが、チャネルの networkid, serviceId などは取り忘れたのでダミーです。ご容赦ください。

@@ -21,8 +21,10 @@ Firefox OS の STB 向けシミュレータや TV Manager API に関する知見
   * [TV app layout guide](https://developer.mozilla.org/en-US/Apps/Design/Firefox_OS_TV_UX/App_layout_guide)
   * [TV Building Blocks](https://developer.mozilla.org/en-US/Apps/Design/Firefox_OS_TV_UX/Building_blocks)
 * Firefox OS アプリ開発について
+  * [MDN- AppCenter](https://developer.mozilla.org/ja/Apps)
   * [MDN- Quickstart](https://developer.mozilla.org/ja/Apps/Quickstart)
   * [MDN- インストール可能な Firefox OS アプリ](https://developer.mozilla.org/ja/Apps/Developing/installable_apps_for_Firefox_OS)
   * [MDN- アプリマニフェスト](https://developer.mozilla.org/ja/Apps/Manifest)
+  * [MDN- アプリ開発ツール](https://developer.mozilla.org/ja/Apps/App_developer_tools)
 
 STB の実機で動作を確認されたい方のためには [Mozilla Japan オフィス](http://www.mozilla.jp/about/contact/#office) に STB を展示しています。[Factory Space を解放している日](http://ja.mozillafactory.org/calendar) にお越し頂くか、Mozilla Japan のスタッフにご連絡頂き、おさわりタイムの予約をしてください。
